@@ -4,7 +4,7 @@ An independent launcher for **Minecraft: Java Edition**, focused on customizatio
 
 > **Status: Early development**
 
-Nekoryn Launcher is a personal software project exploring a modern approach to managing Minecraft. The goal is to create a launcher that combines a clean interface, extensive customization, and convenient management of game installations and modded instances.
+Binky Launcher is a personal software project exploring a modern approach to managing Minecraft. The goal is to create a launcher that combines a clean interface, extensive customization, and convenient management of game installations and modded instances.
 
 ## Goals
 
