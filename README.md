@@ -1,4 +1,4 @@
-# Nekoryn Launcher
+# Binky Launcher
 
 An independent launcher for **Minecraft: Java Edition**, focused on customization, usability, and flexible game instance management.
 
